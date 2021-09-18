@@ -39,7 +39,7 @@ If your application contains Microsoft Power BI reports(PBIT) and you want to vi
 
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
 
-* Technology: Microsoft Power BU Report(PBIT)
+* Technology: Microsoft Power BI Report(PBIT)
 * Techno type: Reports
 * KD: Yes
 * FP count: Yes
