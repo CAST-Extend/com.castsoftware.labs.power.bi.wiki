@@ -1,0 +1,176 @@
+Welcome to the com.castsoftware.labs.power.bi wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+***
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [Supported DBMS servers](#supporteddbms)
+- [Configuration instructions](#configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
+- [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links between custom objects](#links)
+   - [Sample graphical view in Enlighten](#graphical)
+   - [List of quality rules](#rules)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#limitations)
+- [Release Notes](#rn)
+
+<a name="introduction"></a>
+# Introduction 
+This is an Technology Extension for Microsoft Power BI Template Files(PBIT).
+The Extension should be used in the following situation:
+****The application boundary has Microsoft Power BI Reports and that should be covered for Function point computation.
+
+Extension is Compatible with AIP Console.
+
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+If your application contains Microsoft Power BI reports(PBIT) and you want to view these object types and their links with other objects, then you should install this extension.
+
+The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
+
+* Technology: Microsoft Power BU Report(PBIT)
+* Techno type: Reports
+* KD: Yes
+* FP count: Yes
+* Sizing: Yes
+* Quality: No
+
+<a name="aipcompatibility"></a>
+# CAST AIP versions compatibility
+
+This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
+It relies on UA.  
+Furthermore, it has been tested with:    
+- CAST AIP 8.3.37
+
+<a name="supporteddbms"></a>
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS3 | CSS4 | PG on Linux|
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+
+
+<a name="configuration"></a>
+# Configuration instructions
+Package the Microsoft RDL Report Source file with .RDL file extensions. 
+
+Once registered, this extension is integrated to the normal process of CAST analysis.
+
+<a name="operation"></a>
+# Operation instructions
+
+* Download the extension from CAST Extension Downloader
+  * The CAST Extension Downloader is provided along with the CAST Installation
+* Install with CAST Server Manager
+  * Installing an extension with new CAST Schemas
+    * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that   is hosting your existing CAST schemas.
+    * Click Schema Installation or Database Installation on the toolbar
+    * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
+    * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
+    * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+    * Once extension is selected for installation, click the Next button to continue.
+    * The CAST schema installation options will now be displayed.
+    * Click to Proceed to start the installation.
+    * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+* Installing an extension with existing CAST schemas
+  * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
+  * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
+  * You must install the extensions to all the schemas used by your target Application
+Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
+  * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+  * Once extension is selected for installation, click the Next button to continue
+  * The CAST schema installation options will now be displayed
+  * Click to Proceed to start the installation
+  * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+
+
+<a name="preparation"></a>
+## Source preparation and analysis configuration instructions
+
+The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories.
+
+
+The source code for RDL Report files need to be delivered with the following file extensions:
+
+|Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| Microsoft Power BI Report Template| *.PBIT       | Mandatory   | 1 file per report  |
+
+<a name="analysis"></a>
+## Analysis processing
+
+Analyze your delivered application source code in the CAST Management Studio/AIP Console using a User Defined UA Job by Selecting Microsoft Power BI from the technology list.
+
+<a name="checks"></a>
+## Checks to be performed upon analysis
+
+Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
+
+1. Read the UA log
+See messages prefixed by [com.castsoftware.labs.power.bi]
+
+
+
+<a name="expect"></a>
+# What results can you expect?
+
+<a name="objects"></a>
+##  List of custom objects
+
+The following objects will be displayed in CAST Enlighten.
+
+|Object ID |Object Type   | Description |  
+| -------------| ------------- | ----------------- | 
+|2002010004|RDLReport|RDL Report|
+|2002010005|RDLDatasets|RDL Datasets|
+|2002010006|RDLDataset|RDL Dataset|
+|2002010007|RDLQuery|RDL Query|
+|2002010008|RDLSQLQuery|RDLSQLQuery|
+
+This translates to the following in CAST Enlighten: 
+
+<a name="links"></a>
+## List of links between custom objects
+NA
+
+<a name="graphical"></a>
+## Sample graphical view in Enlighten
+![Language Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.power.bi/master/RDL%20REPORT%20OBJECTS.JPG)
+![Language Links1](https://github.com/CAST-Extend/com.castsoftware.labs.power.bi/blob/master/RDLSQLQueryToDB.JPG)
+![Language Links2](https://github.com/CAST-Extend/com.castsoftware.labs.power.bi/blob/master/MetricsComputation.JPG)
+
+
+<a name="rules"></a>
+## List of quality rules
+none
+
+
+<a name="knownIssues"></a>
+# Known issues
+
+- none
+
+<a name="limitations"></a>
+# Limitations and potential enhancements
+
+- none
+
+<a name="rn"></a>
+# Release Notes
+
+## Version 1.0.0 Release Notes
+* Initial version created by Cast Labs Community.
