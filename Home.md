@@ -32,6 +32,9 @@ The Extension should be used in the following situation:
 
 Extension is Compatible with AIP Console.
 
+Use Cases:
+1. Application Discovery
+2. Function Point
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -66,7 +69,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 <a name="configuration"></a>
 # Configuration instructions
-Package the Microsoft RDL Report Source file with .RDL file extensions. 
+Package the Microsoft Power BI Report template files with .pbit file extension. 
+On the analysis Server, configure System Environment Variable PATH to "C:\Program Files\7-Zip" i.e where 7zip software is installed.
+Software to download: https://www.7-zip.org/download.html
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
@@ -103,8 +108,14 @@ Simply right click the "combined group" schema and then select Manage Extensions
 
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories.
 
+Source code Delivery instructions:
 
-The source code for RDL Report files need to be delivered with the following file extensions:
+Microsoft Power BI Template files needs to be created from PBIX files.
+How to convert PBIX to PBIT is mentioned in the following link.
+
+http://www.sqlcircuit.com/2021/06/power-bi-how-to-convert-pbix-file-to.html
+
+The source code for Microsoft Power BI Report Template files need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
@@ -135,11 +146,10 @@ The following objects will be displayed in CAST Enlighten.
 
 |Object ID |Object Type   | Description |  
 | -------------| ------------- | ----------------- | 
-|2002010004|RDLReport|RDL Report|
-|2002010005|RDLDatasets|RDL Datasets|
-|2002010006|RDLDataset|RDL Dataset|
-|2002010007|RDLQuery|RDL Query|
-|2002010008|RDLSQLQuery|RDLSQLQuery|
+|4600004|Power_BI_Report|Power BI Report|
+|4600005|PowerBI_Datasource_SQL_Query|Power BI Datasource SQL Query|
+|4600006|Power_MQuery|Power M Query - for file with .m extension|
+|4600007|PowerBI_onlineDataset|If datasource to Power BI report is other than DB(Like JSON, Excel etc.|
 
 This translates to the following in CAST Enlighten: 
 
@@ -149,10 +159,7 @@ NA
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Language Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.power.bi/master/RDL%20REPORT%20OBJECTS.JPG)
-![Language Links1](https://github.com/CAST-Extend/com.castsoftware.labs.power.bi/blob/master/RDLSQLQueryToDB.JPG)
-![Language Links2](https://github.com/CAST-Extend/com.castsoftware.labs.power.bi/blob/master/MetricsComputation.JPG)
-
+![Language Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.power.bi/main/Flow.JPG)
 
 <a name="rules"></a>
 ## List of quality rules
@@ -162,7 +169,7 @@ none
 <a name="knownIssues"></a>
 # Known issues
 
-- none
+- If Power BI Report is generated using multiple Data sources, need to check PBIT file. Please contact the developer of extension.
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
