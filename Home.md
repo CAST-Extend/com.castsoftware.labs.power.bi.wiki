@@ -49,6 +49,9 @@ The Extension is covering the following use cases: please indicate here the Use 
 * Sizing: Yes
 * Quality: No
 
+Transaction entry Point: Power BI report
+Transaction end point: Online Dataset
+
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
