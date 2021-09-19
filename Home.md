@@ -155,7 +155,11 @@ This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
 ## List of links between custom objects
-NA
+## List of links between custom objects
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| useSelectLink| PowerBI_Datasource_SQL_Query  | Database Table/view|
+| useLink| PowerBI_Datasource_SQL_Query  | Database Table/view|
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
