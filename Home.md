@@ -78,6 +78,8 @@ Software to download: https://www.7-zip.org/download.html
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
+Add dependencies between POWER BI AU and SQL AU. This is mandatory.
+
 <a name="operation"></a>
 # Operation instructions
 
@@ -188,3 +190,6 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+* Updates to analysing SQL query
