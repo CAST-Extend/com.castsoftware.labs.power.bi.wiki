@@ -192,4 +192,7 @@ none
 * Initial version created by Cast Labs Community.
 
 ## Version 1.0.1 Release Notes
-* Updates to analysing SQL query
+* Updates to analysing SQL query\
+ 
+## Version 1.0.2 Release Notes
+Fixed a Bug
