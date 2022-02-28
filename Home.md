@@ -196,3 +196,6 @@ none
  
 ## Version 1.0.2 Release Notes
 Fixed a Bug
+
+## Version 1.0.3 Release Notes
+Fixed a random checksum issue
