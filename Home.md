@@ -198,4 +198,7 @@ none
 Fixed a Bug
 
 ## Version 1.0.3 Release Notes
-Fixed a random checksum issue
+Fixed a random issue with python dictionary object
+
+## Version 1.0.4 Release Notes
+Fixed bug for missing link
