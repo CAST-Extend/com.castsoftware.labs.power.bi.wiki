@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.labs.visual.foxpro wiki!
+Welcome to the com.castsoftware.labs.power.bi wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -26,9 +26,9 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an Technology Extension for Microsoft Visual FoxPro.
+This is an Technology Extension for Microsoft Power BI Template Files(PBIT).
 The Extension should be used in the following situation:
-****The application boundary has Microsoft Visual Foxpro and that should be covered for Function point computation and Application Discovery in CAST Imaging.
+****The application boundary has Microsoft Power BI Reports and that should be covered for Function point computation.
 
 Extension is Compatible with AIP Console.
 
@@ -38,19 +38,19 @@ Use Cases:
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains Microsoft Visual Foxpro and you want to view these object types and their links with other objects, then you should install this extension.
+If your application contains Microsoft Power BI reports(PBIT) and you want to view these object types and their links with other objects, then you should install this extension.
 
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
 
-* Technology: Microsoft Visual Foxpro
-* Techno type: Programming Language
+* Technology: Microsoft Power BI Report(PBIT)
+* Techno type: Reports
 * KD: Yes
 * FP count: Yes
 * Sizing: Yes
 * Quality: No
 
-Transaction entry Point: SCT/VCT Files
-Transaction end point: DBASE file or Database objects
+Transaction entry Point: Power BI report
+Transaction end point: Online Dataset
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -58,7 +58,7 @@ Transaction end point: DBASE file or Database objects
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on UA.  
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.40
+- CAST AIP 8.3.37
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -72,8 +72,13 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 <a name="configuration"></a>
 # Configuration instructions
+Package the Microsoft Power BI Report template files with .pbit file extension. 
+On the analysis Server, configure System Environment Variable PATH to "C:\Program Files\7-Zip" i.e where 7zip software is installed.
+Software to download: https://www.7-zip.org/download.html
 
-Add dependencies between Microsoft Foxpro AU and SQL AU. This is mandatory.
+Once registered, this extension is integrated to the normal process of CAST analysis.
+
+Add dependencies between POWER BI AU and SQL AU. This is mandatory.
 
 <a name="operation"></a>
 # Operation instructions
@@ -109,6 +114,13 @@ Simply right click the "combined group" schema and then select Manage Extensions
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories.
 
 Source code Delivery instructions:
+
+Microsoft Power BI Template files needs to be created from PBIX files.
+How to convert PBIX to PBIT is mentioned in the following link.
+
+http://www.sqlcircuit.com/2021/06/power-bi-how-to-convert-pbix-file-to.html
+
+The source code for Microsoft Power BI Report Template files need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
@@ -178,3 +190,15 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+* Updates to analysing SQL query\
+ 
+## Version 1.0.2 Release Notes
+Fixed a Bug
+
+## Version 1.0.3 Release Notes
+Fixed a random issue with python dictionary object
+
+## Version 1.0.4 Release Notes
+Fixed bug for missing link
