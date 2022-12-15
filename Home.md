@@ -202,3 +202,6 @@ Fixed a random issue with python dictionary object
 
 ## Version 1.0.4 Release Notes
 Fixed bug for missing link
+
+## Version 1.0.5 Release Notes
+Fixed bug with hex characters in the file and metadata file without file description.
